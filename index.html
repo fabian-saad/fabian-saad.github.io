@@ -1,12 +1,96 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+
   <title>Fabian Saad</title>
+  <meta name="description" content="Fabian Saad studies computer science at TU Wien and is interested in offensive security.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="img/plant.png">
+
+  <meta property="og:url" content="https://fabiansaad.com/">
+  <meta property="og:title" content="Fabian Saad">
+  <meta property="og:description" content="Computer science student at TU Wien">
+  <meta property="og:image" content="https://fabiansaad.com/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-  <h1>Fabian Saad</h1>
-  <p>Coming soon.</p>
+
+  <header>
+    <h1><img class="pixel" src="img/plant.png" alt="" width="96" height="96"> Fabian Saad</h1>
+    <p>I study computer science at TU Wien and want to work in offensive security.</p>
+    <nav>
+      <ul>
+        <li><a class="icon-btn" href="mailto:fabian@fabiansaad.com" aria-label="Email" title="fabian@fabiansaad.com"><img src="img/icons/mail.svg" alt="" width="32" height="32"></a></li>
+        <li><a class="icon-btn" href="https://github.com/fabian-saad" aria-label="GitHub" title="GitHub"><img src="img/icons/github.svg" alt="" width="32" height="32"></a></li>
+        <li><a class="icon-btn" href="https://www.linkedin.com/in/fabian-saad" aria-label="LinkedIn" title="LinkedIn"><img src="img/icons/linkedin.png" alt="" width="32" height="32"></a></li>
+        <li><a class="icon-btn" href="CV_Fabian_Saad.pdf" aria-label="CV (PDF)" title="CV (PDF)"><img src="img/icons/cv.svg" alt="" width="32" height="32"></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="projects">
+      <h2><img class="pixel" src="img/projects.png" alt="" width="64" height="64"> Projects</h2>
+
+      <div class="grid">
+
+        <article class="card">
+          <h3>Pixi-Reader</h3>
+          <p class="meta">C, ARM Linux</p>
+          <p>A minimal operating system that replaces Android on an old Alcatel tablet. Only the stock kernel is left. Everything else is a single C program running as PID 1 that shows PDFs and e-books, plays audio and video and records voice memos. With no documentation available, the sound hardware is driven by register sequences reverse-engineered from the original Android driver.</p>
+          <p class="links"><a class="icon-btn" href="https://github.com/fabian-saad/pixi-reader" aria-label="Code on GitHub" title="Code on GitHub"><img class="pixel" src="img/icons/code.png" alt="" width="32" height="32"></a></p>
+        </article>
+
+        <article class="card">
+          <h3>async-openapi-scanner</h3>
+          <p class="meta">Python</p>
+          <p>A scanner that reads an API's OpenAPI specification, finds its endpoints automatically and checks them in parallel for misconfigured CORS and missing security headers. Results come out as a structured JSON report.</p>
+          <p class="links"><a class="icon-btn" href="https://github.com/fabian-saad/async-openapi-scanner" aria-label="Code on GitHub" title="Code on GitHub"><img class="pixel" src="img/icons/code.png" alt="" width="32" height="32"></a></p>
+        </article>
+
+        <article class="card">
+          <h3>biblos</h3>
+          <p class="meta">C</p>
+          <p>A Bible reader for the terminal. You can look up passages, compare translations side by side and change how references are displayed.</p>
+          <p class="links"><a class="icon-btn" href="https://github.com/fabian-saad/biblos" aria-label="Code on GitHub" title="Code on GitHub"><img class="pixel" src="img/icons/code.png" alt="" width="32" height="32"></a></p>
+        </article>
+
+        <article class="card">
+          <h3>wordle-solver</h3>
+          <p class="meta">Python, Playwright</p>
+          <p>Plays the daily NYT Wordle in the browser. It picks each next guess by Shannon entropy, calculated from letter frequencies across large word lists.</p>
+          <p class="links"><a class="icon-btn" href="https://github.com/fabian-saad/wordle-solver" aria-label="Code on GitHub" title="Code on GitHub"><img class="pixel" src="img/icons/code.png" alt="" width="32" height="32"></a></p>
+        </article>
+
+      </div>
+
+      <p class="more">More small projects on <a href="https://github.com/fabian-saad">GitHub</a>.</p>
+    </section>
+
+    <section id="education">
+      <h2><img class="pixel" src="img/education.png" alt="" width="64" height="64"> Education</h2>
+      <p><strong>BSc Computer Science</strong>, TU Wien<br>
+      <span class="meta">Since 2024, expected 2027</span></p>
+    </section>
+
+    <section id="now">
+      <h2><img class="pixel" src="img/now.png" alt="" width="64" height="64"> Now</h2>
+      <p>This semester I'm taking <em>Attacks and Defenses in Computer Security</em> and <em>Introduction to Cryptography</em>. Outside of uni I practise on Hack The Box, TryHackMe and OverTheWire, and I'm working on an encrypted file format of my own.</p>
+      <p>I'm looking for a part-time position in IT security in Vienna. If you have something that fits, I'd be glad to hear from you at <a href="mailto:fabian@fabiansaad.com">fabian@fabiansaad.com</a>.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Disclosure under § 25 MedienG: Fabian Saad, Vienna. Personal website.</p>
+  </footer>
+
 </body>
 </html>
